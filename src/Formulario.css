@@ -1,0 +1,104 @@
+/* Estilos para el contenedor principal */
+.contenedor-principal {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+  
+  /* Estilos para el video de fondo */
+  .video-fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+  }
+  
+  /* Estilos para el contenedor del formulario */
+  .contenedor-formulario {
+    background: rgba(35, 33, 34, 0.8); /* Fondo semitransparente */
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    text-align: center;
+  }
+
+  .titulo-contenedor {
+    color: white;
+
+  }
+  
+  /* Estilos para los campos del formulario */
+  .contenedor-formulario div {
+    margin-bottom: 15px;
+    padding-right: 1.3rem;
+  }
+  
+  .contenedor-formulario label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color:#FF1493;
+  }
+  
+  .contenedor-formulario input,
+  .contenedor-formulario select {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #00f7ff;
+    border-radius: 5px;
+    background-color: black;
+    color: aqua
+    
+  }
+  
+  /* Estilos para los botones */
+  .botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+  }
+  
+  .botones button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    box-shadow: 0 0 7px 4px #FF1493;
+   
+  }
+  
+  .botones button[type="submit"] {
+    transition: 0.3s;
+    background-color: #232122;
+    color: white;
+  }
+  
+  .botones button[type="button"] {
+    transition: 0.3s;
+    background-color: #232122;
+    color: white;
+  }
+
+  .botones button[type="submit"]:hover {
+    transition: 0.3s;
+    box-shadow: 0 0 15px 1px #FF1493, 0 0 17px 1px #FF1493, 0 0 20px 1px #FF1493;
+  }
+
+  .botones button[type="button"]:hover {
+    transition: 0.3s;
+    box-shadow: 0 0 15px 1px #FF1493, 0 0 17px 1px #FF1493, 0 0 20px 1px #FF1493;
+  }
+
+  .mi-alerta-personalizada {
+    background-color: black;
+    border-radius: 15px;
+  }
